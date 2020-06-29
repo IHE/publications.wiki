@@ -1,22 +1,22 @@
 
 Agenda
 * updates from anyone ?
-** John - no progress
-** Martin - conversion tools
-*** changes references to links
-*** header numbering
-*** word conversion issues
-**** some imagings are not converted, and word-drawings are lost (more than 80 are missing)
-**** numbering lost on lists, especially multi-depth
+  * John - no progress
+  * Martin - conversion tools
+    * changes references to links
+    * header numbering
+    * word conversion issues
+    * some imagings are not converted, and word-drawings are lost (more than 80 are missing)
+    * numbering lost on lists, especially multi-depth
 * Dave Clunie
-** will schedule a time.
+  * will schedule a time.
 * Decisions
-** We simply focus on simplified html and not worry in this phase about other formats. Recognizing that future decision to keep with this decision will be made at next face-to-face. Expect that editors will edit html.
-** How do we handle tables, as no encoding is easy to understand tables and IHE uses alot of tables
-** Breakdown levels? Propose that only Volume 1 Profiles, and Volume 2 Transactions. Further refinement is not needed
-** How do we manage image source files (word-drawings, ppt, visio, etc)
+  * We simply focus on simplified html and not worry in this phase about other formats. Recognizing that future decision to keep with this decision will be made at next face-to-face. Expect that editors will edit html.
+  * How do we handle tables, as no encoding is easy to understand tables and IHE uses alot of tables
+  * Breakdown levels? Propose that only Volume 1 Profiles, and Volume 2 Transactions. Further refinement is not needed
+  * How do we manage image source files (word-drawings, ppt, visio, etc)
 * Action Items
-** Move Martin prototype to IHE github?
+  * Move Martin prototype to IHE github?
 
 
 HTML issues
