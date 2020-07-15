@@ -18,6 +18,7 @@ report to ITI committee on progress:
 * basic CSS style
 
 # To Do:
+* Start the whole thing over using this years WORD documents of the Technical Framework
 * bullets are not clean: 
 * table formats are not consistent
   * need to decide which tables require cleanup, which can be left using ugly html
