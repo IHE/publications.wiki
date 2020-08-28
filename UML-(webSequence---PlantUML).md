@@ -1,10 +1,12 @@
-ITI has used WebSequence to draw up some UML sequence diagrams. When we did this we would save the source we used in a text box in the word / pdf document under the Figure. We would export a PNG from Websequence web tool and paste that into the document.
+ITI has used WebSequence to draw up some UML sequence diagrams. When we did this we would save the source we used in a text box in the word / pdf document under the Figure. We would export a PNG from Websequence web tool and paste that into the document. By saving the source inline, we assured the source would not get lost and would be there for us if we needed to adjust the figure. We figured exposing the code to the reader was not a problem, but it was not necessarily the goal.
 
 We chose to extract out the source text and save that in the media folder, and save a high fidelity image from a UML tool in the media folder.
 
-We chose to use PlantUML, as that is as standardized UML language. WebSequence is close, but slightly different. This means that when taking what was WebSequence, we must adjust it a little. Thus the filename extension for the PlantUML script will be ".pu" (alternative is ".plantuml". we just chose the shorter one).
+We chose to use PlantUML, as that is as standardized UML language (useful for many UML diagrams, not just sequence diagrams). WebSequence is close, but slightly different. This means that when taking what was WebSequence, we must adjust it a little. 
 
-Now that we have a text file holding the PlantUML script, we can show that in a box so that we have similar look-and-feel as before without duplicating the PlantUML script. We might one day automate the rendering of the graphic from the PlantUML script, but at this point in the project there is little to be gained by that automation, and that automation would add a quality risk and a reliability risk. By rendering the graphic by hand during authoring we have a persistable graphic that is reliable.
+The filename extension for the PlantUML script will be ".pu" (alternative is ".plantuml". we just chose the shorter one).
+
+We include a link by the figure to the .pu file with the PlantUML script. We could have shown the script in a box, but we decided that benefit is not as helpful as the link. We might one day automate the rendering of the graphic from the PlantUML script, but at this point in the project there is little to be gained by that automation, and that automation would add a quality risk and a reliability risk. By rendering the graphic by hand during authoring we have a persistable graphic that is reliable.
 
 * online tool for rendering diagrams from PlantUML code http://plantuml.com/plantuml
 * good details on PlantUML syntax with examples https://plantuml.com/sequence-diagram
@@ -44,7 +46,7 @@ with
 
 ## updates to html
 
-we chose to remove the UML code from the html, but will bring it back in by way of an iFrame. Since we have the UML code in the media directory as a .pu file, we can just indicate that should be rendered inside a box.. ala a Figure or a codeBlock... It is done different than those, as we use an iFrame. Therefore we remove the inline websequence code (the example below had that websequence code inside a table, others might be rendered differently.)
+we chose to remove the UML code from the html, and include a "note" link to the UML code for download from the media folder. Therefore we remove the inline websequence code (the example below had that websequence code inside a table, others might be rendered differently.)
 
 where before we have
 ```
@@ -64,9 +66,7 @@ we change it to
   Figure 26.4.2.1.2-1: Interaction Diagram for Unexpected Notification Use Case
 </p> 
 <p class="note">
-  <iframe src="media/Figure_26.4.2.1.2-1.pu" width="100%" height="200" title="UML source" style="border:1px solid black;">  
-  </iframe>
-  Figure 26.4.2.1.2-1-uml UML source
+  <a href="media/Figure_26.4.2.1.2-1.pu">UML source for Figure 26.4.2.1.2-1</a>
 </p>
 ```
 
