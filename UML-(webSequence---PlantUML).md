@@ -70,3 +70,24 @@ we change it to
 </p>
 ```
 
+## IG Publisher
+
+Note that the IG publisher can automatically render PlantUML. It requires that the plantuml file be saved in the image-source folder as a .plantuml (yes, it prefers the long extension). 
+
+To get the image of the plantuml to show up in your html, you just call for the SVG
+
+### Markdown
+
+#### when the plantuml is a simple Sequence Diagram
+
+`![Figure 33.1-1: MHD Actor Diagram](ActorsAndTransactions.svg "Figure: MHD Actor Diagram")`
+
+#### When the plantuml is some other diagram type
+
+```
+<div>
+{%include usecase1-processflow.svg%}
+</div>
+
+<div style="clear: left"/>
+```
