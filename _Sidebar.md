@@ -2,6 +2,7 @@ Guidance Articles
 * [Publication layout](https://github.com/IHE/publications/wiki/publication-layout)
 * [Authoring UML diagrams](https://github.com/IHE/publications/wiki/UML-(webSequence---PlantUML))
 * [Authoring long-form Supplements and Whitepapers](https://github.com/IHE/publications/wiki/Authoring-long-form-Supplements-and-Whitepapers)
+* [Authoring IG Published IHE-Profiles](https://github.com/IHE/publications/wiki/Authoring-IG-Publisher-IHE-Profiles)
 * [Revision Management](https://github.com/IHE/publications/wiki/Revision-Management)
 
 Past Minutes
