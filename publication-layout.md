@@ -21,3 +21,5 @@
   * glossary.html -- equivalent to Appendix D: Glossary (not clear if it is an active glossary or uses SKMT Glossary)
   * profiling.html -- equivalent to Appendix E: Profiling
   * statements.html -- equivalent to Appendix F: Integration Statements
+
+Occasionally content gets moved, and it is useful to have a user using the old URL redirected to the new destination. This is also useful with canonical URI to redirect to the html page where that artifact (e.g. a CodeSystem) is published. When a "redirect" is needed, Mary can make that happen. 
