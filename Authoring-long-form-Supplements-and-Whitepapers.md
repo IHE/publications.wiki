@@ -96,7 +96,7 @@ The Publications Committee is the gatekeeper to all publications. This is simila
 1. typical quality and copywrite reviews of the content in the committee's repository
 1. anything that needs to be updated (version number, date, etc), or corrected, must be made within the committee's repository
 1. The content is converted from Markdown to HTML. This is done using the pandoc tool, and a IHE managed stylesheet. This is often written into a batch file that can be part of the managed content of the repository. For example in HIE-Whitepaper, there is a "gen-html.bat" file with the following 
-  `pandoc -r gfm --template=https://github.com/IHE/publications/raw/master/ihe_template.html --metadata title="HIE-Whitepaper" --metadata path-prefix="../../" -w html -o index.html README.md`
+  `pandoc -r gfm --template=https://github.com/IHE/publications/wiki/ihe_template.html --metadata title="HIE-Whitepaper" --metadata path-prefix="../../" -w html -o index.html README.md`
 1. copy the html output to the publications repo (checked in to the repository)
 1. index.html files likely need to be updated to point at the new content, or explain the change
 1. note that any change to the committee content must be committed to the committee GitHub repository 
