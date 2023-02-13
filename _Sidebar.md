@@ -1,7 +1,7 @@
 Guidance Articles
 * [Publication Layout](https://github.com/IHE/publications/wiki/publication-layout)
 * [Authoring UML Diagrams](https://github.com/IHE/publications/wiki/UML-(webSequence---PlantUML))
-* [Authoring Long Form Supplements and Whitepapers](https://github.com/IHE/publications/wiki/Authoring-Long-Form-Supplements-and-White-Papers)
+* [Authoring Long Form Supplements and White Papers](https://github.com/IHE/publications/wiki/Authoring-Long-Form-Supplements-and-White-Papers)
 * [Authoring IG Published IHE Profiles](https://github.com/IHE/publications/wiki/Authoring-IG-Publisher-IHE-Profiles)
 * [Public Comment Phase](https://github.com/IHE/publications/wiki/Public-Comment-phase)
 * [Revision Management](https://github.com/IHE/publications/wiki/Revision-Management)
