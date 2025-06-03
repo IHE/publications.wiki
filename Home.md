@@ -7,5 +7,5 @@ Welcome to the publications wiki!
 * [Authoring Long Form Supplements and White Papers](https://github.com/IHE/publications/wiki/Authoring-Long-Form-Supplements-and-White-Papers)
 * [Converting Final Text WORD to HTML](https://github.com/IHE/publications/wiki/Converting-Final-Text-WORD-to-HTML)
 * [Instructions to Authors using IG Publisher](https://github.com/IHE/supplement-template/wiki/Getting-Started)
-* [Public Comment Phase](https://github.com/IHE/publications/wiki/Public-Comment-phase)
+* [Public Comment Phase and beyond](https://github.com/IHE/publications/wiki/Public-Comment-phase)
 
