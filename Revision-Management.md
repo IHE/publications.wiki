@@ -26,13 +26,13 @@ The fluid nature of [Publications](https://github.com/IHE/publications) reposito
 
 For [Publications](https://github.com/IHE/publications), there will need to be a decision point made that the content is ready for publication. This is not unlike what is done today on a WORD/PDF basis. Likely similar trigger events will happen with the [Publications](https://github.com/IHE/publications).
 
-Some trigger event, usually a domain committee determining that their folder is ready for publication, will cause the [Publications](https://github.com/IHE/publications) repository to go through a deployment step. This publication process is initiated by the creation of a [github issue on the publications repo](https://github.com/IHE/publications/issues) indicating what is to be released, what version, why, etc.
+The domain committee determining that their supplement (e.g., IG, Profile, whitepaper) is ready for publication. The domain committee co-chairs will contact Mary to start the publication process. The domain committee must assure that their supplement is fully ready to be published, that all issues are resolved, and the committee has reviewed carefully the quality of the product.
 
-At this point IHE will follow a similar process as we do today with WORD/PDF. There is a review of the changes relative to a set of criteria, including appropriate copyright and crediting. This review makes sure that the content is appropriately marked as a revision as appropriate. 
+This publication process is initiated by the creation of a [github issue on the publications repo](https://github.com/IHE/publications/issues) indicating what is to be released, what version, why, etc.  At this point IHE will follow a similar process as we do today with WORD/PDF. There is a review of the changes relative to a set of criteria, including appropriate copyright and crediting. This review makes sure that the content is appropriately marked as a revision as appropriate. 
 
 The content will be moved from [Publications](https://github.com/IHE/publications) to [Profiles](https://profiles.ihe.net) and a check for quality between the IHE staff and the co-chairs of the domains affected.
 
-Any changes that are needed during this deployment step will be reflected back on the [Publications](https://github.com/IHE/publications) repository.
+Any changes that are needed during this deployment step will be reflected back on the [Publications](https://github.com/IHE/publications) repository, and back to the domain committee Github repository.
 
 ## IG Publications
 
