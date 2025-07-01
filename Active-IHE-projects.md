@@ -49,7 +49,6 @@
 * PCC - RIPT -- https://github.com/IHE/PCC.RIPT -- Andrea Fourquet
 * PCC - RECON -- https://github.com/IHE/RECON -- Andrea Fourquet
 * PCC - EMS-Overall -- https://github.com/IHE/EMS-Overall
-* RO - XRTS-- https://github.com/IHE/RO.XRTS -- Martin von Siebenthal
 * PaLM - RPC -- https://github.com/IHE/PaLM.RPC -- Alexander Goel
 * Connectathon - Test.Asbestos -- https://github.com/IHE/Test.Asbestos -- Sunil
 * DEV - SDPi - https://github.com/IHE/DEV.SDPi -- David Gregorczyk
@@ -57,6 +56,10 @@
 * QRPH - VRDR -- https://github.com/IHE/QRPH.VRDR (forked from https://github.com/HL7/vrdr) -- Andrea Fourquet
 * RAD - IDR -- https://github.com/IHE/RAD.IDR -- Kinson Ho
 * QRPH - CCG -- https://github.com/IHE/QRPH.CCG -- Derek Ritz, Luke Duncan
+* RO - SMRT -- https://github.com/IHE/RO.SMRT -- Thomas Schwere 
+
+## archived as not being developed
+* RO - XRTS-- https://github.com/IHE/RO.XRTS -- Martin von Siebenthal
 
 ## Joint IHE and HL7 projects
 * PCC / HL7 -- SANER -- https://github.com/HL7/fhir-saner -- Keith Boone
