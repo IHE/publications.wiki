@@ -39,6 +39,9 @@ This phase covers the initial writing up to the point that the committee has app
 * Where many comments are submitted using the comment form or spreadsheet submission; one issue could summarize and point at the tracking spreadsheet.
 * Use of GitHub Issues to track all changes enables discovery of why a change was made.
 * Use of GitHub Issues and Pull-Requests enables controlled changes with historic provenance
+* A Pull-Request will be against a named branch. The CI build will build any updates to branches. 
+  * https://build.fhir.org/ig/IHE/{domain}/branches/{branch}
+  * watch [zulip ig-build stream ](https://chat.fhir.org/#narrow/channel/179297-committers.2Fnotification/topic/ig-build)for errors
 * See [Change-Proposal](#change-proposal)
 
 # Change Proposal
